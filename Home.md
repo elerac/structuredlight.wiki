@@ -21,7 +21,7 @@ decode    = gray.decode(imgs_code, thresh=img_thresh)
 ```
 
 ## 3. Posi-Nega comparing
-For each light pattern, positive and negative patterns are projected, and positive and negative images are taken. Each pixel is binarized by comparing the value of the positive image with the value of the negative image. This method requires a larger number of projections, but it is the most robust for binarization.
+For each light pattern, positive and negative patterns are projected, and images are taken. Each pixel is binarized by comparing the value of the positive image with the value of the negative image. This method requires a larger number of projections, but it is the most robust for binarization.
 ![](https://github.com/elerac/structuredlight/blob/master/documents/posinega_comparing.png)
 ```python
 imgs_posi = gray.generate((width, height))
