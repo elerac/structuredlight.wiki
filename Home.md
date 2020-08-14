@@ -1,4 +1,4 @@
-# How to binarize a grayscale image?
+# How to binarize a grayscale image
 To find the corresponding points between the projector and the camera, we need to know the code at each pixel position in the image. Some of the codes (Binary, Gray, XOR, ...) are binary numbers. Therefore, it is necessary to convert the captured grayscale image into the binary image.
 
 ## 1. Simple thresholding
