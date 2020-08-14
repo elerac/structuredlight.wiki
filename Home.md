@@ -17,7 +17,7 @@ imlist = gray.generate((width, height))
 img_white = np.full((width, height), 255, dtype=np.uint8)
 img_black = np.full((width, height),  0 , dtype=np.uint8)
 img_thresh = 0.5*img_white + 0.5*img_black
-decode    = gray.decode(imlist, thresh=img_thresh)
+img_index = gray.decode(imlist, thresh=img_thresh)
 ```
 
 ## 3. Posi-Nega comparing
@@ -26,5 +26,5 @@ For each light pattern, positive and negative patterns are projected, and images
 ```python
 imlist_posi = gray.generate((width, height))
 imlist_nega = [ 255-img for img in imlist_posi ]
-decode    = gray.decode(imlist_posi, imlist_nega)
+img_index = gray.decode(imlist_posi, imlist_nega)
 ```
