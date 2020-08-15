@@ -14,8 +14,8 @@ Two images are prepared in advance: an image taken with an all-black pattern (in
 ![](https://github.com/elerac/structuredlight/blob/master/documents/perpixel_thresholding.png)
 ```python
 imlist = gray.generate((width, height))
-img_white = np.full((width, height), 255, dtype=np.uint8)
-img_black = np.full((width, height),  0 , dtype=np.uint8)
+img_white = np.full((height, width), 255, dtype=np.uint8)
+img_black = np.full((height, width),  0 , dtype=np.uint8)
 img_thresh = 0.5*img_white + 0.5*img_black
 img_index = gray.decode(imlist, thresh=img_thresh)
 ```
